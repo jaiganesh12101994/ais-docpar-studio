@@ -26,8 +26,8 @@ Download one of these from the [Releases page](https://github.com/jaiganesh12101
 
 | File | What it does |
 |---|---|
-| `AIS-DocPar Studio Setup <version>.exe` | Installs the app and adds shortcuts |
-| `AIS-DocPar Studio Portable <version>.exe` | Runs without installing. Documents are kept in `AIS-DocPar Studio Data` beside the file |
+| `AIS-DocPar.Studio.Setup.<version>.exe` | Installs the app and adds shortcuts |
+| `AIS-DocPar.Studio.Portable.<version>.exe` | Runs without installing. Documents are kept in `AIS-DocPar Studio Data` beside the file |
 
 The files are not digitally signed, so Windows may show a SmartScreen warning the first time.
 
