@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --studio-blue: #185abd;
+  --studio-blue-hover: #144ca3;
+  --studio-blue-active: #0f3d85;
+  --studio-canvas: #f0f0f0;
+  --studio-chrome: #f3f2f1;
+  --studio-surface: #ffffff;
+  --studio-border: #e1dfdd;
+  --studio-text: #242424;
+  --studio-muted: #605e5c;
+  --font-ui: "Segoe UI Variable", "Segoe UI", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-tamil: "Noto Sans Tamil", "Latha", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.dark {
+  --studio-blue: #2b7cd3;
+  --studio-blue-hover: #3a8ee6;
+  --studio-blue-active: #1f66b2;
+  --studio-canvas: #1a1a1a;
+  --studio-chrome: #242424;
+  --studio-surface: #292929;
+  --studio-border: #3d3d3d;
+  --studio-text: #f3f2f1;
+  --studio-muted: #a19f9d;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-ui);
+  background-color: var(--studio-canvas);
+  color: var(--studio-text);
+  overflow: hidden;
+}
+
+.font-tamil {
+  font-family: var(--font-tamil);
+}
+
+.font-english {
+  font-family: var(--font-ui);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Casual Docs reserves the full unscaled page width, which pushes a zoomed-out page off centre. */
+.docx-pane div[style*='min-width: 816px'],
+.docx-pane div[style*='min-width: 1168px'] {
+  min-width: var(--docx-page-width) !important;
+}
+
+/* Review is done from the app's Review tab. Without this, Casual Docs' own review column
+   takes most of a half-width panel and pushes the page out of view. */
+.docx-pane [data-testid='suggesting-mode-banner'],
+.docx-pane [data-testid='tracked-changes-action-bar'],
+.docx-pane .docx-unified-sidebar {
+  display: none !important;
+}
+.docx-pane div[style*='translateX(-176px)'] {
+  translate: 176px 0;
+}
+
+/* Each panel's own toolbar: compact, and wrapped so that every button is visible in half the window. */
+.docx-pane [data-testid='formatting-bar'] {
+  flex-wrap: wrap;
+  overflow: visible;
+  gap: 2px 3px;
+  padding: 3px 6px;
+  border-radius: 0;
+  border-bottom: 1px solid var(--doc-border, #e0e0e0);
+}
+.docx-pane [data-testid='formatting-bar'] > [role='group'] {
+  display: contents;
+}
+.docx-pane [data-testid='formatting-bar'] button {
+  height: 25px;
+  font-size: 12px;
+}
+.docx-pane [data-testid='formatting-bar'] button[data-testid]:not([data-testid='font-size-display']):not([data-testid='toolbar-alignment']) {
+  width: 24px;
+}
+/* Light the list button that matches the list at the cursor. */
+.docx-pane[data-list] [data-testid='formatting-bar'] button:is([aria-label^='Bullet List'], [aria-label^='Numbered List']) {
+  background-color: transparent !important;
+  color: inherit !important;
+}
+.docx-pane[data-list='bullet'] [data-testid='formatting-bar'] button[aria-label^='Bullet List'],
+.docx-pane[data-list='numbered'] [data-testid='formatting-bar'] button[aria-label^='Numbered List'] {
+  background-color: rgb(24 90 189 / 0.16) !important;
+}
+.docx-pane [data-testid='formatting-bar'] > div:has(> button[aria-label*='Ctrl+Shift+E']),
+.docx-pane [data-testid='formatting-bar'] > .w-px {
+  display: none;
+}
+/* Comments have no place to show here, and tracking is switched for both panels in the Review tab.
+   The pop-ups on selected text repeat this toolbar and the app's AI pane, and cover the page. */
+.docx-pane [data-testid='toolbar-add-comment'],
+.docx-pane [data-testid='formatting-bar'] button[aria-label^='Editing ('],
+.docx-pane [data-testid='formatting-bar'] button[aria-label^='Suggesting ('],
+[data-testid='floating-add-comment-button'],
+[data-testid='desktop-format-bar'],
+[data-testid='selection-ask-ai-pill'] {
+  display: none !important;
+}
+
+/* Lets the zoomed-out page's negative margin shorten the scroll area, so nothing blank follows the last page. */
+.docx-pane .paged-editor {
+  display: flow-root;
+}
+
+/* Casual Docs panels: the app's own "Show Marks" setting */
+.docx-pane--marks .layout-paragraph > .layout-line:last-child::after {
+  content: '¶';
+  color: #185abd;
+  opacity: 0.4;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Subtle Fluent scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.35);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 128, 0.55);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* In the desktop window the top bar moves the window, and leaves room for the window buttons. */
+.app-title-bar {
+  -webkit-app-region: drag;
+  padding-right: calc(100vw - env(titlebar-area-width, 100vw) + 12px);
+}
+.app-title-bar button {
+  -webkit-app-region: no-drag;
+}

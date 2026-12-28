@@ -1,0 +1,232 @@
+import type { BilingualDocument } from '../types/document';
+import { createFormattingForType } from '../utils/documentSync';
+
+export const SAMPLE_DOCUMENTS: BilingualDocument[] = [
+  {
+    id: 'doc-services-agreement',
+    title: 'Software Localization & Services Agreement',
+    tamilFileName: 'Software_Agreement_Tamil.docx',
+    englishFileName: 'Software_Agreement_English.docx',
+    updatedAt: '2026-11-29T10:30:00.000Z',
+    pageSettings: {
+      margins: 'normal',
+      pageSize: 'A4',
+      showParagraphMarks: false,
+      syncScroll: true,
+      syncRowHeights: false,
+      formatSyncLocked: true,
+      zoom: 100,
+    },
+    blocks: [
+      {
+        id: 'seg-1',
+        type: 'heading1',
+        tamilText: 'மென்பொருள் சேவைகள் மற்றும் மொழிபெயர்ப்பு ஒப்பந்தம்',
+        englishText: 'Software Services & Localization Agreement',
+        tamilFormatting: createFormattingForType('heading1'),
+        englishFormatting: createFormattingForType('heading1'),
+        reviewStatus: 'approved',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'seg-2',
+        type: 'paragraph',
+        tamilText:
+          'இந்த ஒப்பந்தம் 2026 நவம்பர் 15 அன்று சென்னை மெரிடியன் தொழில்நுட்ப நிறுவனத்திற்கும் ("சேவை வழங்குநர்") மற்றும் தென்னிந்திய டிஜிட்டல் பதிப்பகத்திற்கும் ("வாடிக்கையாளர்") இடையே முறையாக மேற்கொள்ளப்படுகிறது.',
+        englishText:
+          'This Agreement is formally entered into on November 15, 2026, between Meridian Technologies Chennai ("Service Provider") and South India Digital Publishing ("Client").',
+        tamilFormatting: createFormattingForType('paragraph'),
+        englishFormatting: createFormattingForType('paragraph'),
+        reviewStatus: 'approved',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'seg-3',
+        type: 'heading2',
+        tamilText: '1. பணியின் நோக்கம் மற்றும் வழங்கல்கள்',
+        englishText: '1. Scope of Work and Deliverables',
+        tamilFormatting: createFormattingForType('heading2'),
+        englishFormatting: createFormattingForType('heading2'),
+        reviewStatus: 'reviewed',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'seg-4',
+        type: 'paragraph',
+        tamilText:
+          'சேவை வழங்குநர் அனைத்து சட்ட மற்றும் தொழில்நுட்ப ஆவணங்களையும் தமிழ் மற்றும் ஆங்கிலம் ஆகிய இரு மொழிகளிலும் ஒரே வடிவமைப்பு, அட்டவணை அமைப்பு மற்றும் தரநிலையுடன் தயாரித்து வழங்குவதற்கு ஒப்புக்கொள்கிறார்.',
+        englishText:
+          'The Service Provider agrees to prepare and deliver all legal and technical documentation in both Tamil and English with identical formatting, table layout, and publication standards.',
+        tamilFormatting: createFormattingForType('paragraph'),
+        englishFormatting: createFormattingForType('paragraph'),
+        reviewStatus: 'reviewed',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'seg-5',
+        type: 'bulletList',
+        tamilText:
+          'இருமொழி .docx ஆவணங்களில் தலைப்புகள், எழுத்துரு அளவுகள் மற்றும் பக்க ஓரங்கள் முழுமையாக ஒத்திசைக்கப்பட்டிருக்க வேண்டும்.',
+        englishText:
+          'Headings, font sizes, and page margins across bilingual .docx documents must remain fully synchronized.',
+        tamilFormatting: createFormattingForType('bulletList'),
+        englishFormatting: createFormattingForType('bulletList'),
+        reviewStatus: 'draft',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'seg-6',
+        type: 'bulletList',
+        tamilText:
+          'ஒவ்வொரு பிரிவும் தொழில்நுட்ப கலைச்சொல் அகராதியின்படி சரிபார்க்கப்பட்டு இறுதி ஒப்புதலுக்கு சமர்ப்பிக்கப்படும்.',
+        englishText:
+          'Each section shall be verified against the approved technical terminology glossary before submission for final sign-off.',
+        tamilFormatting: createFormattingForType('bulletList'),
+        englishFormatting: createFormattingForType('bulletList'),
+        reviewStatus: 'draft',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'seg-7',
+        type: 'heading2',
+        tamilText: '2. விநியோக அட்டவணை மற்றும் கட்டண விவரம்',
+        englishText: '2. Delivery Schedule & Fee Breakdown',
+        tamilFormatting: createFormattingForType('heading2'),
+        englishFormatting: createFormattingForType('heading2'),
+        reviewStatus: 'draft',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'seg-8',
+        type: 'table',
+        tamilText: '',
+        englishText: '',
+        tamilFormatting: createFormattingForType('table'),
+        englishFormatting: createFormattingForType('table'),
+        tamilTable: {
+          headers: ['கட்டம்', 'வழங்கல் விவரம்', 'காலக்கெடு', 'கட்டணம் (INR)'],
+          rows: [
+            ['கட்டம் 1', 'ஆரம்ப மொழிபெயர்ப்பு மற்றும் கலைச்சொல் பட்டியல்', '10 நாட்கள்', '₹1,20,000'],
+            ['கட்டம் 2', 'இருமொழி வடிவமைப்பு ஒத்திசைவு மற்றும் திருத்தம்', '7 நாட்கள்', '₹85,000'],
+            ['கட்டம் 3', 'இறுதி தரச் சோதனை மற்றும் .docx வெளியீடு', '5 நாட்கள்', '₹45,000'],
+          ],
+        },
+        englishTable: {
+          headers: ['Phase', 'Deliverable Description', 'Timeline', 'Fee (INR)'],
+          rows: [
+            ['Phase 1', 'Initial Translation & Terminology Glossary', '10 Days', '₹1,20,000'],
+            ['Phase 2', 'Bilingual Format Sync & Editorial Review', '7 Days', '₹85,000'],
+            ['Phase 3', 'Final QA Sign-Off & .docx Release', '5 Days', '₹45,000'],
+          ],
+        },
+        reviewStatus: 'flagged',
+        reviewNote: 'Confirm whether GST is inclusive in Phase 3 fee across both versions.',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'seg-9',
+        type: 'heading2',
+        tamilText: '3. இரகசியக்காப்பு மற்றும் தரவுப் பாதுகாப்பு',
+        englishText: '3. Confidentiality and Data Protection',
+        tamilFormatting: createFormattingForType('heading2'),
+        englishFormatting: createFormattingForType('heading2'),
+        reviewStatus: 'draft',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'seg-10',
+        type: 'quote',
+        tamilText:
+          'இரு தரப்பினரும் பகிர்ந்து கொள்ளும் அனைத்து ஆவணங்களும், மூலக் கோப்புகளும் மற்றும் வாடிக்கையாளர் தரவுகளும் எழுத்துப்பூர்வ அனுமதியின்றி மூன்றாம் தரப்பினருக்கு வெளியிடப்படக் கூடாது.',
+        englishText:
+          'All documents, source files, and client records exchanged between both parties shall remain strictly confidential and must not be disclosed to any third party without prior written consent.',
+        tamilFormatting: createFormattingForType('quote'),
+        englishFormatting: createFormattingForType('quote'),
+        reviewStatus: 'draft',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'seg-11',
+        type: 'paragraph',
+        tamilText:
+          'மேற்கண்ட விதிமுறைகளுக்கு உடன்பட்டு இரு தரப்பினரின் அங்கீகரிக்கப்பட்ட பிரதிநிதிகள் கீழே கையொப்பமிடுகின்றனர்.',
+        englishText:
+          'In witness whereof, the authorized representatives of both parties hereby execute this Agreement below.',
+        tamilFormatting: createFormattingForType('paragraph', { italic: true, spacingAfter: 14 }),
+        englishFormatting: createFormattingForType('paragraph', { italic: true, spacingAfter: 14 }),
+        reviewStatus: 'draft',
+        lastEditedSide: 'both',
+      },
+    ],
+  },
+  {
+    id: 'doc-public-circular',
+    title: 'Municipal Smart Water Telemetry Circular',
+    tamilFileName: 'Smart_Water_Circular_TA.docx',
+    englishFileName: 'Smart_Water_Circular_EN.docx',
+    updatedAt: '2026-11-28T16:15:00.000Z',
+    pageSettings: {
+      margins: 'normal',
+      pageSize: 'A4',
+      showParagraphMarks: false,
+      syncScroll: true,
+      syncRowHeights: false,
+      formatSyncLocked: true,
+      zoom: 100,
+    },
+    blocks: [
+      {
+        id: 'cir-1',
+        type: 'heading1',
+        tamilText: 'நகராட்சி ஸ்மார்ட் குடிநீர் கண்காணிப்பு சுற்றறிக்கை',
+        englishText: 'Municipal Smart Water Monitoring Circular',
+        tamilFormatting: createFormattingForType('heading1'),
+        englishFormatting: createFormattingForType('heading1'),
+        reviewStatus: 'approved',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'cir-2',
+        type: 'paragraph',
+        tamilText:
+          'அனைத்து மண்டலப் பொறியாளர்களுக்கும் அறிவிக்கப்படுவது யாதெனில், டிசம்பர் 2026 முதல் புதிய டிஜிட்டல் குடிநீர் அழுத்த உணரிகள் அனைத்து முக்கிய விநியோக நிலையங்களிலும் இயக்கப்படும்.',
+        englishText:
+          'All Zonal Engineers are hereby notified that beginning December 2026, digital water pressure sensors will be commissioned across all primary distribution stations.',
+        tamilFormatting: createFormattingForType('paragraph'),
+        englishFormatting: createFormattingForType('paragraph'),
+        reviewStatus: 'reviewed',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'cir-3',
+        type: 'heading2',
+        tamilText: 'செயல்படுத்தல் வழிகாட்டுதல்கள்',
+        englishText: 'Implementation Guidelines',
+        tamilFormatting: createFormattingForType('heading2'),
+        englishFormatting: createFormattingForType('heading2'),
+        reviewStatus: 'draft',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'cir-4',
+        type: 'numberedList',
+        tamilText: 'ஒவ்வொரு மண்டலமும் வாராந்திர நீரோட்ட அறிக்கையை இருமொழி வடிவத்தில் சமர்ப்பிக்க வேண்டும்.',
+        englishText: 'Each zone must submit a weekly flow diagnostics report in bilingual format.',
+        tamilFormatting: createFormattingForType('numberedList'),
+        englishFormatting: createFormattingForType('numberedList'),
+        reviewStatus: 'draft',
+        lastEditedSide: 'both',
+      },
+      {
+        id: 'cir-5',
+        type: 'numberedList',
+        tamilText: 'கசிவு கண்டறியப்பட்டால் 4 மணி நேரத்திற்குள் பராமரிப்புக் குழுவிற்கு தகவல் தெரிவிக்க வேண்டும்.',
+        englishText: 'Any detected pipeline leak must be escalated to the maintenance unit within 4 hours.',
+        tamilFormatting: createFormattingForType('numberedList'),
+        englishFormatting: createFormattingForType('numberedList'),
+        reviewStatus: 'draft',
+        lastEditedSide: 'both',
+      },
+    ],
+  },
+];

@@ -1,0 +1,6 @@
+{
+  "name": "AIS-DocPar Studio",
+  "description": "Split-screen parallel bilingual (.docx) document editor and reviewer for Tamil and English documents with synchronized formatting and multi-provider AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
