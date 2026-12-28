@@ -96,3 +96,7 @@ This takes a few minutes and puts the installer and the portable version in `rel
 | `src/utils/` | Word export, scroll sync, zoom and fonts |
 | `server.ts` | Local server for the app and the AI providers |
 | `desktop/` | The Windows window, icons and packaging |
+
+## Licence
+
+[MIT](LICENSE). The packages this app uses, including Casual Docs, have their own licences.
