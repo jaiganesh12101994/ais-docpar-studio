@@ -22,7 +22,7 @@ AIS-DocPar Studio opens the two `.docx` files of a translation next to each othe
 
 ## Install on Windows
 
-Build the two files as shown under [Build the Windows app](#build-the-windows-app), then choose one:
+Download one of these from the [Releases page](https://github.com/jaiganesh12101994/ais-docpar-studio/releases/latest):
 
 | File | What it does |
 |---|---|
